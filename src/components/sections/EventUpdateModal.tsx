@@ -56,7 +56,7 @@ export function EventUpdateModal() {
                         <div className="mx-auto my-7 h-1 w-16 rounded-full bg-[#F5B942]" />
 
                         <p className="text-lg font-extrabold sm:text-xl">
-                            13–20 DECEMBER 2026
+                            11-17 APRIL 2027
                         </p>
 
                         <p className="mt-2 text-sm font-medium text-gray-200 sm:text-base">
@@ -96,99 +96,122 @@ export function EventUpdateModal() {
                         </p>
 
                         <h2 className="mt-3 text-2xl font-extrabold text-[#071C35]">
-                            NESI WEEK 2026 RESCHEDULED
+                            NESI WEEK 2026 MOVES TO APRIL 2027
                         </h2>
 
                         <p className="mt-3 font-bold text-[#C58A16]">
-                            A Bigger Vision. Stronger Partnerships. Greater Impact.
+                            Collaboration. Innovation. The Future of Nigeria's Power Sector.
                         </p>
 
                         <p className="mt-3 font-bold text-gray-800">
-                            New Dates: 13–20 December 2026 | Abuja, Nigeria
+                            New Dates: 11–17 April 2027 | Abuja, Nigeria
                         </p>
 
                         <div className="mt-6 space-y-4 text-sm leading-7 text-gray-700">
+
+
                             <p>
-                                Dear Esteemed Stakeholders, Partners, Exhibitors, Speakers,
-                                Innovators and Participants,
+                                NESI Platform Limited, convener of NESI WEEK (Nigeria
+                                Electricity Week), has announced the rescheduling of the
+                                2026 edition of the national electricity sector gathering
+                                to <strong>11–17 April 2027.</strong>
                             </p>
 
                             <p>
-                                The journey to Powering the Future continues!
+                                The event, which was previously scheduled to take place
+                                in December 2026, will now hold over seven days in Abuja,
+                                with the Velodrome of the Moshood Abiola National Stadium
+                                serving as its proposed venue.
                             </p>
 
                             <p>
-                                We wish to inform you that NESI WEEK (Nigeria Electricity Supply Industry) 2026, the National Energy, Sustainability & Innovation
-                                Week, has been rescheduled from its previously announced
-                                dates of 15–22 November 2026 to 13–20 December 2026 in Abuja,
-                                Nigeria.
+                                The decision to move the event follows the need to allow
+                                additional time for stakeholder coordination, institutional
+                                engagement and broader participation across Nigeria's
+                                electricity and energy ecosystem. The extended preparation
+                                period is also expected to strengthen programme delivery
+                                and create greater opportunities for government institutions,
+                                industry operators, investors, technology companies,
+                                development partners and other stakeholders to participate
+                                meaningfully.
                             </p>
 
                             <p>
-                                This adjustment follows the need for further stakeholder
-                                coordination and additional preparations to strengthen
-                                programme delivery and ensure a more impactful experience
-                                for everyone involved.
+                                Speaking on the development, Dr. Obiorah Anthony,
+                                Convener of NESI WEEK and Chief Executive Officer of
+                                NESI Platform Limited, described the rescheduling as
+                                an opportunity to build a more inclusive and impactful
+                                platform for the sector.
+                            </p>
+
+                            <blockquote className="border-l-4 border-[#C58A16] pl-4 italic text-gray-600">
+                                "NESI WEEK is conceived as more than an annual gathering.
+                                It is a national platform for bringing together the
+                                institutions, businesses, innovators, investors and
+                                consumers who shape Nigeria's electricity future. We
+                                believe that the additional preparation time will enable
+                                us to deepen engagement, strengthen partnerships and
+                                deliver an event that reflects the scale of opportunities
+                                and challenges within the sector."
+                            </blockquote>
+
+                            <p>
+                                Operating under the theme <strong>"Powering the Future,"</strong>
+                                NESI WEEK will retain its seven-day programme architecture,
+                                bringing together policy dialogue, industry exhibitions,
+                                technology showcases, innovation, sports, consumer
+                                engagement and industry recognition.
                             </p>
 
                             <p>
-                                Co-organised by NESI Platform Limited and the Federal
-                                Ministry of Power, NESI WEEK is more than an event. It is a
-                                national platform for shaping conversations, unlocking
-                                opportunities, showcasing innovation and accelerating
-                                collaboration across Nigeria’s electricity and energy
-                                ecosystem.
+                                The programme will feature the <strong>NESI CEO & Policy Forum</strong>,
+                                providing a high-level platform for discussions on electricity
+                                sector reforms, investment, policy direction and market
+                                development. The <strong>NESI Expo</strong> will showcase
+                                products, technologies, infrastructure and services shaping
+                                the future of electricity, while <strong>NESI TechFest</strong>
+                                will provide a platform for emerging technologies and
+                                practical solutions to sector challenges.
                             </p>
 
                             <p>
-                                Under the theme “Powering the Future,” we remain committed
-                                to bringing together policymakers, regulators, industry
-                                leaders, investors, manufacturers, technology providers,
-                                entrepreneurs and innovators to explore practical solutions
-                                and new opportunities for the future of energy in Nigeria.
+                                The <strong>NESI Innovation Challenge</strong> will spotlight
+                                promising innovations and home-grown solutions addressing
+                                critical issues across the electricity value chain. Through
+                                <strong> NESI Games</strong>, the event will also use sports
+                                to promote corporate engagement, teamwork and sustainability
+                                within the energy ecosystem.
                             </p>
 
                             <p>
-                                From the NESI CEO & Policy Forum and NESI Expo to the NESI
-                                Innovation Challenge, NESI Future Energy Experience™, NESI
-                                Games and NESI Awards, the programme is designed to connect
-                                ideas with action, innovation with investment, and
-                                partnerships with tangible opportunities.
+                                A dedicated consumer engagement initiative,
+                                <strong> NESI 24 – Electricity Consumer Resolution Hub</strong>,
+                                will provide an interface for electricity consumers to access
+                                information, raise concerns and engage with relevant sector
+                                stakeholders. The week will culminate in the
+                                <strong> NESI Awards</strong>, recognising outstanding
+                                contributions, leadership, innovation and excellence across
+                                the Nigerian electricity industry.
                             </p>
 
                             <p>
-                                We sincerely apologise for any inconvenience the change of
-                                dates may cause and appreciate the understanding, patience
-                                and continued support of our partners, speakers, exhibitors
-                                and participants.
+                                NESI WEEK is designed to connect the different parts of the
+                                electricity ecosystem on one platform, encouraging practical
+                                conversations, new partnerships and solutions that can
+                                contribute to a more reliable, efficient, accessible and
+                                sustainable electricity market.
+                            </p>
+
+                            <p>
+                                NESI Platform Limited reaffirmed its commitment to working
+                                with the Federal Ministry of Power, relevant government
+                                agencies, industry associations, electricity market
+                                participants and development partners towards delivering
+                                the event.
                             </p>
 
                             <p className="font-bold text-[#071C35]">
-                                Please update your calendars: 13–20 December 2026, Abuja,
-                                Nigeria.
-                            </p>
-
-                            <p>
-                                All existing stakeholders and participants are encouraged
-                                to remain engaged as we continue preparations for this
-                                landmark gathering.
-                            </p>
-
-                            <p>
-                                The mission remains unchanged. The vision remains bold.
-                                The commitment to Nigeria’s electricity and energy future
-                                remains unwavering.
-                            </p>
-
-                            <p className="font-bold text-[#071C35]">
-                                NESI WEEK 2026 — POWERING THE FUTURE.
-                            </p>
-
-                            <p>
-                                We look forward to welcoming you to Abuja in December as
-                                we bring the Nigerian electricity and energy ecosystem
-                                together to connect, collaborate, innovate and power the
-                                future.
+                                Please update your calendars: 11–17 April 2027, Abuja, Nigeria.
                             </p>
 
                             <p>
@@ -201,15 +224,10 @@ export function EventUpdateModal() {
                                 </a>
                             </p>
 
-                            {/* <p>
-                                Official website: www.nigeriaelectricityweek.com
-                            </p> */}
-
                             <p className="font-bold text-[#071C35]">
                                 NESI Platform Limited
                                 <br />
-                                Co-organisers of NESI WEEK 2026, alongside the Federal
-                                Ministry of Power.
+                                Convener of NESI WEEK.
                             </p>
                         </div>
 
@@ -220,8 +238,9 @@ export function EventUpdateModal() {
                             Close Announcement
                         </button>
                     </div>
+
                 )}
             </div>
-        </div>
+        </div >
     );
 }

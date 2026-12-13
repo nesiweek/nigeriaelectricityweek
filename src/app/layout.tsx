@@ -9,9 +9,9 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
-const title = "NESI Week 2026 | Powering the Future";
+const title = "NESI Week 2027 | Powering the Future";
 const description =
-  "Nigeria Electricity Week (NESI Week) 2026 — 13-20 December | Velodrome, National Stadium, Abuja.";
+  "Nigeria Electricity Week (NESI Week) 2027 — 11-17 April | Velodrome, National Stadium, Abuja.";
 const ogImage = "/images/hero/Cover_electricite.jpg";
 
 export const metadata: Metadata = {

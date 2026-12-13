@@ -3,9 +3,9 @@ import Logo from "@/components/Logo";
 import Countdown from "@/components/Countdown";
 
 export const metadata: Metadata = {
-  title: "NESI Week 2026 | Coming Soon",
+  title: "NESI Week 2027 | Coming Soon",
   description:
-    "Nigeria Electricity Week (NESI Week) 2026 — 13–20 December, Abuja, Nigeria.",
+    "Nigeria Electricity Week (NESI Week) 2027 — 11-17 April, Abuja, Nigeria.",
 };
 
 export default function ComingSoonPage() {
@@ -90,7 +90,7 @@ export default function ComingSoonPage() {
           </div>
 
           <div className="flex flex-col items-center gap-2 text-sm font-semibold tracking-[0.03em] text-gold [animation:fade-up_0.7s_ease_0.32s_both] sm:flex-row sm:justify-center sm:gap-3">
-            <span>13–20 December 2026</span>
+            <span>11–17 April 2027</span>
             <span className="hidden h-1 w-1 rounded-full bg-white/30 sm:block" />
             <span>Abuja, Nigeria</span>
           </div>
@@ -98,7 +98,7 @@ export default function ComingSoonPage() {
       </main>
 
       <footer className="relative z-10 flex shrink-0 flex-col items-center gap-1.5 border-t border-white/[0.07] px-[5vw] py-[clamp(10px,2vh,24px)] text-center text-[11px] text-white/35 sm:flex-row sm:justify-between sm:text-[12.5px]">
-        <span>&copy; 2026 NESI Platform Limited. All rights reserved.</span>
+        <span>&copy; 2027 NESI Platform Limited. All rights reserved.</span>
         <span className="flex flex-col gap-1 sm:flex-row sm:gap-4">
           <a
             href="tel:+2348037987223"

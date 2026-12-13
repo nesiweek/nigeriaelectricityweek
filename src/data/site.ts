@@ -8,7 +8,7 @@ export const siteConfig = {
   description:
     "Nigeria's premier annual electricity and energy ecosystem platform bringing together policymakers, regulators, utilities, investors, technology providers, innovators, development partners and consumers to shape the future of the Nigerian Electricity Supply Industry.",
   motto: "One Ecosystem. One Platform. One Future.",
-  eventDates: "13–20 December 2026",
+  eventDates: "11-17 April 2027",
   eventLocation: "Velodrome, National Stadium, Abuja",
   url: "https://www.nigeriaelectricityweek.com",
   organiser: "NESI Platform Limited",
