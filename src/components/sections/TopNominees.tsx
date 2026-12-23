@@ -8,105 +8,86 @@ import { Reveal } from "@/components/ui/Reveal";
 
 const nomineeSlides = [
     {
-        src: "/images/nominees/1.jpeg",
-        alt: "NESI Awards top nominees ",
-        label: "Top nominees",
+        src: "/images/awards/award1.jpeg",
+        alt: "Most reliable power plant ",
+        label: "most reliable power plant",
     },
     {
-        src: "/images/nominees/2.jpeg",
-        alt: "NESI Awards for Customer, Renewables and Energy Transition",
-        label: "Customer, Renewables and Energy Transition",
+        src: "/images/awards/award2.jpeg",
+        alt: "Power sector innovation of the year",
+        label: "Power sector innovation of the year",
     },
     {
-        src: "/images/nominees/3.jpeg",
+        src: "/images/awards/award3.jpeg",
         alt: "NESI Awards for Distribution and Customer",
         label: "Distribution and Customer",
     },
     {
-        src: "/images/nominees/4.jpeg",
+        src: "/images/awards/award4.jpeg",
         alt: "NESI Awards for Generation",
         label: "Generation",
     },
     {
-        src: "/images/nominees/5.jpeg",
+        src: "/images/awards/award5.jpeg",
         alt: "NESI Awards for innovation, Technology and Investment",
         label: "Innovation, Technology and Investment",
     },
     {
-        src: "/images/nominees/6.jpeg",
+        src: "/images/awards/award6.jpeg",
         alt: "NESI Awards for Leadership and People",
         label: "Leadership and people",
     },
     {
-        src: "/images/nominees/7.jpeg",
+        src: "/images/awards/award7.jpeg",
         alt: "NESI Awards for Transmission and Market",
         label: "Transmission and market",
     },
     {
-        src: "/images/nominees/8.jpeg",
+        src: "/images/awards/award8.jpeg",
         alt: "NESI Awards for Transmission and Market",
         label: "Transmission and market",
     },
     {
-        src: "/images/nominees/9.jpeg",
+        src: "/images/awards/award9.jpeg",
         alt: "NESI Awards for Transmission and Market",
         label: "Transmission and market",
     },
     {
-        src: "/images/nominees/10.jpeg",
+        src: "/images/awards/award10.jpeg",
         alt: "NESI Awards for Transmission and Market",
         label: "Transmission and market",
     },
     {
-        src: "/images/nominees/11.jpeg",
+        src: "/images/awards/award11.jpeg",
         alt: "NESI Awards for Transmission and Market",
         label: "Transmission and market",
     },
     {
-        src: "/images/nominees/12.jpeg",
+        src: "/images/awards/award12.jpeg",
         alt: "NESI Awards for Transmission and Market",
         label: "Transmission and market",
     },
     {
-        src: "/images/nominees/13.jpeg",
+        src: "/images/awards/award13.jpeg",
         alt: "NESI Awards for Transmission and Market",
         label: "Transmission and market",
     },
     {
-        src: "/images/nominees/14.jpeg",
+        src: "/images/awards/award14.jpeg",
         alt: "NESI Awards for Transmission and Market",
         label: "Transmission and market",
     },
     {
-        src: "/images/nominees/15.jpeg",
+        src: "/images/awards/award15.jpeg",
         alt: "NESI Awards for Transmission and Market",
         label: "Transmission and market",
     },
     {
-        src: "/images/nominees/16.jpeg",
+        src: "/images/awards/award16.jpeg",
         alt: "NESI Awards for Transmission and Market",
         label: "Transmission and market",
     },
-    {
-        src: "/images/nominees/17.jpeg",
-        alt: "NESI Awards for Transmission and Market",
-        label: "Transmission and market",
-    },
-    {
-        src: "/images/nominees/18.jpeg",
-        alt: "NESI Awards for Transmission and Market",
-        label: "Transmission and market",
-    },
-    {
-        src: "/images/nominees/19.jpeg",
-        alt: "NESI Awards for Transmission and Market",
-        label: "Transmission and market",
-    },
-    {
-        src: "/images/nominees/20.jpeg",
-        alt: "NESI Awards for Transmission and Market",
-        label: "Transmission and market",
-    }
+
 ];
 
 const lastIndex = nomineeSlides.length - 1;
@@ -241,11 +222,11 @@ export function TopNominees() {
                             className="text-[clamp(2rem,4.5vw,3.5rem)] font-bold leading-tight tracking-tight"
                         >
                             Meet the{" "}
-                            <span className="text-gold-light">Top Nominees</span>
+                            <span className="text-gold-light">Award Winners</span>
                         </h2>
 
                         <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-white/80 sm:text-lg sm:leading-8">
-                            Celebrating the top nominees of the NESI Awards! .
+                            Celebrating the winners of the NESI Awards! .
                         </p>
                     </div>
                 </Reveal>
